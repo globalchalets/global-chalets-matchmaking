@@ -2,7 +2,7 @@ const fs = require('fs');
 const log = fs.createWriteStream('app.log', { flags: 'a' });
 console.log = (...args) => log.write(args.join(' ') + '\n');
 const WebSocket = require('ws');
-const wss = new WebSocket.Server({ port: 443 });
+const wss = new WebSocket.Server({ port: process.env.PORT || 443 });
 
 let rooms = {};
 
@@ -29,4 +29,4 @@ wss.on('connection', ws => {
     });
 });
 
-console.log('Matchmaking server running on ws://localhost:443');
+console.log('Matchmaking server running on port', process.env.PORT || 443);

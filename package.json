@@ -1,0 +1,14 @@
+{
+  "name": "global-chalets-matchmaking",
+  "version": "1.0.0",
+  "description": "Matchmaking server for GLOBAL CHALETS multiplayer",
+  "main": "matchmaking.js",
+  "scripts": {
+    "start": "node matchmaking.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
